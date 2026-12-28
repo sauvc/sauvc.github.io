@@ -2,279 +2,279 @@
 open: true # expand the table when the page loads
 # hidden: true # keep this table off the page, e.g. while entering results
 teams:
-  # - id: AU-001
+  # - id: AU-01
   #   name: Manta Claus
   #   url: https://example.com # optional
   #   institute: University of New South Wales
   #   institute-url: https://www.unsw.edu.au/ # optional
   #   location: Australia
   #   flag: 🇦🇺 # optional, derived from the first two letters of the id
-  - id: AU-001
+  - id: AU-01
     name: Auvelier
     institute: Independent team
     location: Australia
-  - id: BD-001
+  - id: BD-01
     name: BRACU Duburi
     url: https://bracuduburi.com/
     institute: BRAC University
     institute-url: https://www.bracu.ac.bd/
     location: Bangladesh
-  - id: CN-001
+  - id: CN-01
     name: Shark Hunter
     institute: Naval University of Engineering
     location: China
-  - id: CN-002
+  - id: CN-02
     name: Red fighter
     institute: Naval University of Engineering
     location: China
-  - id: CN-003
+  - id: CN-03
     name: Azure Vanguard
     institute: Naval University of Engineering
     location: China
-  - id: EG-001
+  - id: EG-01
     name: Triton_AASTMT
     institute: Arab Academy for Science, Technology and Maritime Transport
     institute-url: https://aast.edu/
     location: Egypt
-  - id: HK-001
+  - id: HK-01
     name: MANTARAY
     url: https://www.polyu.edu.hk/engineeringentrepreneurshipclub/competitions/international-competition-sauvc/
     institute: The Hong Kong Polytechnic University
     institute-url: https://www.polyu.edu.hk/
     location: Hong Kong
-  - id: HK-002
+  - id: HK-02
     name: Pioneer
     url: https://www.ee.cityu.edu.hk/~rovteam/
     institute: City University of Hong Kong
     institute-url: https://www.cityu.edu.hk/
     location: Hong Kong
-  - id: HK-003
+  - id: HK-03
     name: Hierophant
     url: https://www.ee.cityu.edu.hk/~rovteam/
     institute: City University of Hong Kong
     institute-url: https://www.cityu.edu.hk/
     location: Hong Kong
-  - id: ID-001
+  - id: ID-01
     name: Barelang MART - KRAKEN
-    institute: Batam State Polytechnic
+    institute: Polibatam University
     institute-url: https://www.polibatam.ac.id/
     location: Indonesia
-  - id: ID-002
+  - id: ID-02
     name: Barelang MART - GAMERA
-    institute: Batam State Polytechnic
+    institute: Polibatam University
     institute-url: https://www.polibatam.ac.id/
     location: Indonesia
-  - id: ID-003
+  - id: ID-03
     name: Orca AUV UGM
     institute: Universitas Gadjah Mada
     institute-url: https://ugm.ac.id/
     location: Indonesia
-  - id: ID-004
+  - id: ID-04
     name: TECH_SAS
     url: https://btp.telkomuniversity.ac.id/landing/telkom-university-innovation-gallery/tech-sas
     institute: Telkom University
     institute-url: https://telkomuniversity.ac.id/
     location: Indonesia
-  - id: ID-005
+  - id: ID-05
     name: TRITON_SAS
     url: https://btp.telkomuniversity.ac.id/landing/telkom-university-innovation-gallery/tech-sas
     institute: Telkom University
     institute-url: https://telkomuniversity.ac.id/
     location: Indonesia
-  - id: ID-006
+  - id: ID-06
     name: Cupank Rexink AUV
     institute: Universitas Gadjah Mada
     institute-url: https://ugm.ac.id/
     location: Indonesia
-  - id: ID-007
+  - id: ID-07
     name: Marine Belido
     institute: Universitas Multi Data Palembang
     institute-url: https://mdp.ac.id/
     location: Indonesia
-  - id: ID-008
+  - id: ID-08
     name: Banyubramanta ITS
     url: https://www.instagram.com/banyubramanta.its/
     institute: Institut Teknologi Sepuluh Nopember
     institute-url: https://www.its.ac.id/
     location: Indonesia
-  - id: ID-009
+  - id: ID-09
     name: HYDROships
     url: https://www.instagram.com/hydroships.ppns/
     institute: Shipbuilding Institute of Polytechnic Surabaya
     institute-url: https://ppns.ac.id/
     location: Indonesia
-  - id: ID-010
+  - id: ID-10
     name: Rimau AUV
     institute: Universitas Sriwijaya
     institute-url: https://www.unsri.ac.id/
     location: Indonesia
-  - id: IN-001
+  - id: IN-01
     name: DTU AUV
     url: https://auv-dtu.netlify.app/
     institute: Delhi Technological University
     institute-url: https://dtu.ac.in/
     location: India
-  - id: IN-002
+  - id: IN-02
     name: TEAM NIRMA AUV
     url: https://cra.nirmauni.ac.in/students-activities/auv/
     institute: Institute of Technology, Nirma University
     institute-url: https://technology.nirmauni.ac.in/
     location: India
-  - id: IN-003
+  - id: IN-03
     name: Team Tiburon
     url: https://teamtiburon.pages.dev/
     institute: National Institute of Technology, Rourkela
     institute-url: https://www.nitrkl.ac.in/
     location: India
-  - id: IN-004
+  - id: IN-04
     name: Chinmaya AUV
     institute: Chinmaya Vishwa Vidyapeeth
     institute-url: https://www.cvv.ac.in/
     location: India
-  - id: IN-005
+  - id: IN-05
     name: Team Robosphere
     url: https://www.instagram.com/robosphere_gu
     institute: Gandhinagar Institute of Technology, Gandhinagar University
     institute-url: https://www.gandhinagaruni.ac.in/
     location: India
-  - id: IN-006
+  - id: IN-06
     name: Avalon
     institute: Indian Institute of Technology, Roorkee
     institute-url: https://www.iitr.ac.in/
     location: India
-  - id: IN-007
+  - id: IN-07
     name: ARITRA
     institute: Indian Institute of Technology Madras
     institute-url: https://www.iitm.ac.in/
     location: India
-  - id: IN-008
+  - id: IN-08
     name: AUV-MITB
     url: https://www.auvmitb.in/
     institute: Manipal Institute of Technology, Bengaluru
     institute-url: https://www.manipal.edu/mit-bengaluru
     location: India
-  - id: IN-009
+  - id: IN-09
     name: Team Brahmaputra
     institute: Birla Vishvakarma Mahavidyalaya Engineering College
     institute-url: https://bvmengineering.ac.in/
     location: India
-  - id: IN-010
+  - id: IN-10
     name: MU-AUV
     institute: Mahindra University
     institute-url: https://www.mahindrauniversity.edu.in/
     location: India
-  - id: IN-011
+  - id: IN-11
     name: Team Christ College
     institute: Christ College of Engineering, Irinjalakuda
     institute-url: https://cce.edu.in/
     location: India
-  - id: IN-012
+  - id: IN-12
     name: Nautical Navigators
     institute: Rajagiri College of Social Sciences, Christ College of Engineering, Good Shepherd Public School and Jr College
     location: India
-  - id: IN-013
+  - id: IN-13
     name: Oceanus
     institute: KMEA Engineering College Kochi, Vidyodaya School Kochi, RIT Kottayam, Good Shepherd Public School and Jr College Changanassery
     location: India
-  - id: IN-014
+  - id: IN-14
     name: MACEROV
     institute: Mar Athanasius College of Engineering
     institute-url: https://mace.ac.in/
     location: India
-  - id: IN-015
+  - id: IN-15
     name: TEAM NEPTUNEX -DR AIT
     institute: Dr. Ambedkar Institute of Technology
     institute-url: https://drait.edu.in/
     location: India
-  - id: IN-016
+  - id: IN-16
     name: TEAM NIRA
     url: https://auviiitdm.github.io/
     institute: Indian Institute of Information Technology, Design and Manufacturing, Kancheepuram
     institute-url: https://www.iiitdm.ac.in/
     location: India
-  - id: IN-017
+  - id: IN-17
     name: AUV-IITK
     url: https://auviitk.com/
     institute: Indian Institute of Technology, Kanpur
     institute-url: https://www.iitk.ac.in/
     location: India
-  - id: IN-018
+  - id: IN-18
     name: Dreadnought Robotics
     url: https://dreadnoughtrobotics.org/
     institute: Vellore Institute of Technology, Chennai
     institute-url: https://chennai.vit.ac.in/
     location: India
-  - id: LK-001
+  - id: LK-01
     name: Diyathra
     institute: University of Moratuwa
     institute-url: https://uom.lk/
     location: Sri Lanka
-  - id: LK-002
+  - id: LK-02
     name: DIYAKAWA
     institute: University of Moratuwa
     institute-url: https://uom.lk/
     location: Sri Lanka
-  - id: LK-003
+  - id: LK-03
     name: Yathra
     institute: University of Peradeniya
     institute-url: https://www.pdn.ac.lk/
     location: Sri Lanka
-  - id: LK-004
+  - id: LK-04
     name: Team HammerHead
     url: https://www.instagram.com/team_hammer_head/
     institute: NSBM Green University
     institute-url: https://www.nsbm.ac.lk/
     location: Sri Lanka
-  - id: MY-001
+  - id: MY-01
     name: Deeptech UTM
     institute: Universiti Teknologi Malaysia
     institute-url: https://www.utm.my/
     location: Malaysia
-  - id: MY-002
+  - id: MY-02
     name: Leviathan
     institute: Universiti Teknologi Malaysia
     institute-url: https://www.utm.my/
     location: Malaysia
-  - id: PL-001
+  - id: PL-01
     name: KN SPA
     url: https://knspaiblsps.pl/index.html
     institute: University of Warsaw
     institute-url: https://en.uw.edu.pl/
     location: Poland
-  - id: RU-001
+  - id: RU-01
     name: Hydronautics
     url: https://github.com/hydronautics-team
     institute: Bauman Moscow State Technical University
     institute-url: https://bmstu.ru/
     location: Russia
-  - id: SG-001
+  - id: SG-01
     name: Aquanox
     institute: Singapore Polytechnic
     institute-url: https://www.sp.edu.sg/
     location: Singapore
-  - id: SG-002
+  - id: SG-02
     name: Nabla
     url: https://mecatron.sg/
     institute: Nanyang Technological University
     institute-url: https://www.ntu.edu.sg/
     location: Singapore
-  - id: SG-003
+  - id: SG-03
     name: Unicron
     url: https://mecatron.sg/
     institute: Nanyang Technological University
     institute-url: https://www.ntu.edu.sg/
     location: Singapore
-  - id: TW-001
+  - id: TW-01
     name: NYCU ORCA AUV
     institute: National Yang Ming Chiao Tung University
     institute-url: https://www.nycu.edu.tw/
     location: Taiwan
-  - id: VN-001
+  - id: VN-01
     name: ISLAB - HCMUTE
     institute: Ho Chi Minh City University of Technology and Engineering
     institute-url: https://hcmute.edu.vn/
     location: Vietnam
-  - id: VN-002
+  - id: VN-02
     name: VinSubmarine
     institute: VinUniversity
     institute-url: https://vinuni.edu.vn/

@@ -14,9 +14,9 @@ stats:
   - number: 0
     type: Controls
     caption: Completely autonomous
-action: Registration Open
-action_link: https://forms.gle/YyoVd9U8wkAErJ3HA # optional, turns the action into a button
-action_info: <a href="https://sauvc.org/rulebook/">Rulebook</a> for SAUVC 2027 Released! # optional, may contain HTML
+action: Short-listed teams announced
+action_link: /#shortlisted # optional, turns the action into a button
+# action_info: Submit video by 8 February # optional line under the action, may contain HTML
 
     # EXAMPLES:
     # Submit video by 8 February 2019
