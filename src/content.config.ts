@@ -122,9 +122,9 @@ export const collections = {
     }),
   ),
 
-  // Teams. Every list refers to teams in registered.yml by id.
-  registered: files(
-    'teams/registered.yml',
+  // Teams. The other lists refer to teams in shortlisted.yml by id.
+  shortlisted: files(
+    'teams/shortlisted.yml',
     record({
       ...table,
       teams: list(
@@ -140,7 +140,6 @@ export const collections = {
       ),
     }),
   ),
-  shortlisted: files('teams/shortlisted.yml', record({ ...table, teams: list(z.string()) })),
   innovationAward: files(
     'teams/innovation-award.yml',
     record({ ...table, teams: list(z.string()) }),

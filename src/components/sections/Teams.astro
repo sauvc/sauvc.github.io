@@ -4,7 +4,7 @@ import TeamCells from '../TeamCells.astro';
 import { one, teams, url } from '../../lib/content';
 
 const { year } = await one('edition');
-const { registered, winners, innovationAward, qualified, shortlisted } = await teams();
+const { winners, innovationAward, qualified, shortlisted } = await teams();
 
 const shown = (table: { hidden: boolean }, rows: unknown[]) => !table.hidden && rows.length > 0;
 const columns = ['Team ID', 'Team Name', 'Institute', 'Location'];
@@ -68,17 +68,6 @@ const columns = ['Team ID', 'Team Name', 'Institute', 'Location'];
       columns={columns}
       open={shortlisted.open}>
       {shortlisted.teams.map((t) => <tr><td>{t.id}</td><TeamCells team={t} /></tr>)}
-    </TeamsTable>
-  )}
-
-  {shown(registered, registered.teams) && (
-    <TeamsTable
-      id="registered"
-      title={`SAUVC ${year} Registered Teams`}
-      class="table-teams"
-      columns={columns}
-      open={registered.open}>
-      {registered.teams.map((t) => <tr><td>{t.id}</td><TeamCells team={t} /></tr>)}
     </TeamsTable>
   )}
 </section>

@@ -4,7 +4,7 @@ import { flag } from '../lib/content';
 
 /** The name, institute and location cells of a team table row. */
 interface Props {
-  team: CollectionEntry<'registered'>['data']['teams'][number];
+  team: CollectionEntry<'shortlisted'>['data']['teams'][number];
 }
 
 const { team } = Astro.props;

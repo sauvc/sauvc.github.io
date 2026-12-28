@@ -12,7 +12,7 @@ All content lives in [`src/content/`](src/content). Lists of things (teams, spon
 | `site.yml` | Site title and description used in search results and social media previews |
 | `info/*.md` | The four cards at the top of the page |
 | `competition.md` | The competition text, including the rulebook link |
-| `teams/*.yml` | Registered, short-listed, finalist and winning teams |
+| `teams/*.yml` | Short-listed, finalist, innovation award and winning teams |
 | `schedule.yml` | Day-by-day schedule |
 | `speakers.yml` | Guest speakers |
 | `travel.yml`, `travel/*.md` | Travel photo and one card per topic (`order` sets the position) |
@@ -26,7 +26,7 @@ All content lives in [`src/content/`](src/content). Lists of things (teams, spon
 
 To show or hide a section, add or comment out its line under `sections:` in `edition.yml`. The navbar follows the same list.
 
-The team lists in `teams/` refer to teams in `registered.yml` by id (for example `AU-05`). A team table appears once it has entries; add `hidden: true` to keep it off the page while you enter results. The flag next to each team comes from the first two letters of its id; set `flag:` on the team to override it.
+`teams/shortlisted.yml` holds the details of every short-listed team. The other lists in `teams/` refer to those teams by id (for example `AU-001`): add finalists to `qualified.yml`, then the winners to `winners.yml` and `innovation-award.yml`. A team table appears once it has entries; add `hidden: true` to keep it off the page while you enter results. The flag next to each team comes from the first two letters of its id; set `flag:` on the team to override it.
 
 Images go in [`public/img/`](public/img) and are referred to by their path from there, e.g. `img/sponsors/oes.png`. Preferred sizes:
 

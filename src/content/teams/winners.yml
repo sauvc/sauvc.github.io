@@ -1,4 +1,4 @@
-# Winners, in display order. Each refers to a team id from registered.yml.
+# Winners, in display order. Each refers to a team id from shortlisted.yml.
 # hidden: true # keep the winners off the page, e.g. while entering results
 teams:
   # - id: TR-98

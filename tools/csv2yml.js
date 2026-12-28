@@ -1,5 +1,5 @@
-// Converts a CSV export of registered teams into the format of src/content/teams/registered.yml.
-// Usage: node csv2yml.js teams.csv > ../src/content/teams/registered.yml
+// Converts a CSV export of short-listed teams into the format of src/content/teams/shortlisted.yml.
+// Usage: node csv2yml.js teams.csv > ../src/content/teams/shortlisted.yml
 const csv = require('csvtojson');
 const YAML = require('yamljs');
 
