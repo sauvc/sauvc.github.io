@@ -13,10 +13,10 @@
     "check": "astro check"
   },
   "dependencies": {
-    "astro": "^7.4.13"
+    "astro": "^7.5.4"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   }
 }
